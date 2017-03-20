@@ -11,6 +11,8 @@ This software is intended to be just a hobby OS. Creator makes no warranty for t
 System requirements:  
 
 x86 compatible computer  
-64Kb of RAM  
+128Kb of RAM (1MB recommended) 
 1.44Mb disk  
 VGA graphics card
+
+A ne2000 compatible nic is required if the network module must be enabled.
